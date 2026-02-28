@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SavoriaPremium</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================
+       NAVBAR
+       ============================ -->
+  <nav class="navbar">
+    <a href="#" class="nav-logo">
+      <span class="savoria">Savoria</span><span class="premium">Premium</span>
+    </a>
+    <div class="nav-links">
+      <a href="#">Beranda</a>
+      <a href="#menu">Wilayah</a>
+      <a href="#about">Tentang Kami</a>
+      <a href="#" class="btn-mode-gratis">
+        <span class="crown">👑</span> Mode Gratis
+      </a>
+    </div>
+  </nav>
+
+  <!-- ============================
+       HERO
+       ============================ -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-hashtag">#BanggaBuatanIndonesia</div>
+      <h1>
+        Semua Rasa Favoritmu<br>
+        Ada Di <span class="savoria-pink">Savoria</span><br>
+        <span class="savoria-pink">Premium</span>
+      </h1>
+      <p>Website ini berperan sebagai etalase yang menyajikan informasi produk.</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn-primary">Jelajahi Menu &nbsp;→</a>
+        <a href="#about" class="btn-secondary">Pelajari Lebih Lanjut</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       MENU SECTION
+       ============================ -->
+  <section class="menu-section" id="menu">
+    <div class="section-center">
+      <h2>Jelajahi Rasa Premium</h2>
+      <p>Temukan kuliner terbaik berdasarkan kategori favoritmu atau cari berdasarkan wilayah asal UMKM.</p>
+    </div>
+
+    <!-- Filter toggle -->
+    <div class="filter-toggles">
+      <button class="filter-toggle"><span class="fi">⚙️</span> Kategori</button>
+      <button class="filter-toggle"><span class="fi">📍</span> Wilayah</button>
+    </div>
+
+    <!-- Category pills -->
+    <div class="category-pills">
+      <button class="pill active" onclick="filterCategory('semua', this)">Semua</button>
+      <button class="pill" onclick="filterCategory('makanan-berat', this)">Makanan Berat</button>
+      <button class="pill" onclick="filterCategory('minuman', this)">Minuman</button>
+      <button class="pill" onclick="filterCategory('dessert', this)">Dessert</button>
+      <button class="pill" onclick="filterCategory('makanan-ringan', this)">Makanan Ringan</button>
+      <button class="pill" onclick="filterCategory('makanan-pedas', this)">Makanan Pedas</button>
+    </div>
+
+    <!-- Products Grid -->
+    <div class="products-grid" id="productsGrid">
+
+      <!-- 1. Kopi Kenangan -->
+      <div class="product-card" data-cat="minuman">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80" alt="Kopi Kenangan" />
+          <span class="card-badge badge-coffee">Coffee Shop</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Kopi Kenangan mantan</div>
+          <div class="card-vendor">Cikarang Festival (Cifest)</div>
+          <a class="card-location"
+             href="https://maps.app.goo.gl/uDafvmhJ1Yyshqgw5"
+             target="_blank" rel="noopener">
+            <span class="pin">📍</span> Cikarang Selatan
+          </a>
+          <div class="card-meta"><span class="star">⭐</span> 4.7 · 150 Terjual</div>
+          <div class="card-price">Rp 20.000</div>
+        </div>
+      </div>
+
+      <!-- 2. Seblak mewek -->
+      <div class="product-card" data-cat="makanan-pedas">
+        <div class="card-img-wrap">
+          <img src="https://nibble-images.b-cdn.net/nibble/original_images/389848189.jpg?class=large" alt="Seblak" />
+          <span class="card-badge badge-pedas">Makanan Pedas</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Seblak mewek</div>
+          <div class="card-vendor">Bumi Cikarang Makmur (BCM)</div>
+          <a class="card-location"
+             href="https://maps.app.goo.gl/R3NP87mG3RtouSR66"
+             target="_blank" rel="noopener">
+            <span class="pin">📍</span> Cikarang Selatan
+          </a>
+          <div class="card-meta"><span class="star">⭐</span> 4.8 · 320 Terjual</div>
+          <div class="card-price">Rp 10.000</div>
+        </div>
+      </div>
+
+      <!-- 3. Dessert -->
+      <div class="product-card" data-cat="dessert">
+        <div class="card-img-wrap">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWwANnimH7fTHHwvkSi88hgoGqxSn7lzLrpw&s" />
+          <span class="card-badge badge-dessert">Dessert</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Dessert</div>
+          <div class="card-vendor">Caramel SBC (Salad Buah Cifest)</div>
+          <a class="card-location"
+             href="https://maps.app.goo.gl/RPSPJM9Hb4UhF4nGA"
+             target="_blank" rel="noopener">
+            <span class="pin">📍</span> Cifest, Cikarang Selatan
+          </a>
+          <div class="card-meta"><span class="star">⭐</span> 4.7 · 400 Terjual</div>
+          <div class="card-price">Rp 20.000</div>
+        </div>
+      </div>
+
+      <!-- 4. Minuman Segar -->
+      <div class="product-card" data-cat="minuman">
+        <div class="card-img-wrap">
+          <img src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/7a23ed74-50ed-4ae2-8a02-257e0ece8a82_Go-Biz_20210830_102906.jpeg" alt="Minuman Segar" />
+          <span class="card-badge badge-minuman">Minuman</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Dawet durian ratu</div>
+          <div class="card-vendor">Dawet Durian Ratu Cikarang</div>
+          <a class="card-location"
+             href="https://maps.app.goo.gl/TwQ9XNsc4iM2cBVK8"
+             target="_blank" rel="noopener">
+            <span class="pin">📍</span> Jatireja, Cikarang Timur
+          </a>
+          <div class="card-meta"><span class="star">⭐</span> 4.6 · 120 Terjual</div>
+          <div class="card-price">Rp 15.000</div>
+        </div>
+      </div>
+
+      <!-- 5. Lucky Drink -->
+      <div class="product-card" data-cat="minuman">
+        <div class="card-img-wrap">
+          <img src="https://cdn.rri.co.id/berita/44/images/1701382129043-E/udhdc9544bh0arw.jpeg" alt="Lucky Drink" />
+          <span class="card-badge badge-minuman">Minuman</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Lucky Drink & Rokupang</div>
+          <div class="card-vendor">Lucky Drink & Rokupang</div>
+          <a class="card-location"
+             href="https://share.google/DfkuD5cb2kUJyJunu"
+             target="_blank" rel="noopener">
+            <span class="pin">📍</span> Mekarmukti, Cikarang Utara
+          </a>
+          <div class="card-meta"><span class="star">⭐</span> 4.9 · 85 Terjual</div>
+          <div class="card-price">Rp 10.000</div>
+        </div>
+      </div>
+
+      <!-- 6. Nasi Padang -->
+      <div class="product-card" data-cat="makanan-berat">
+        <div class="card-img-wrap">
+          <img src="https://katasumbar.com/wp-content/uploads/2023/07/Seporsi-Nasi-Padang.jpg" alt="Nasi Padang" />
+          <span class="card-badge badge-berat">Makanan Berat</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Nasi padang</div>
+          <div class="card-vendor">Nasi Padang Fahmi</div>
+          <a class="card-location"
+             href="https://maps.app.goo.gl/KtXBcrNAHr2A5hh38?g_st=aw"
+             target="_blank" rel="noopener">
+            <span class="pin">📍</span> Pegadungan, Cikarang Selatan
+          </a>
+          <div class="card-meta"><span class="star">⭐</span> 4.8 · 340 Terjual</div>
+          <div class="card-price">Rp 15.000</div>
+        </div>
+      </div>
+
+      <!-- 7. Oniisan Japanese -->
+      <div class="product-card" data-cat="makanan-berat">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=400&q=80" alt="Oniisan Japanese" />
+          <span class="card-badge badge-berat">Makanan Berat</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Oniisan Japanese Cuisine...</div>
+          <div class="card-vendor">Oniisan Japanese Cuisine CINITY</div>
+          <a class="card-location"
+             href="https://maps.app.goo.gl/7phUNBT3kxwjYjar9?g_st=aw"
+             target="_blank" rel="noopener">
+            <span class="pin">📍</span> Karangraharja, Cikarang Utara
+          </a>
+          <div class="card-meta"><span class="star">⭐</span> 4.8 · 210 Terjual</div>
+          <div class="card-price">Rp 15.000</div>
+        </div>
+      </div>
+
+      <!-- 8. ES DOGER -->
+      <div class="product-card" data-cat="minuman">
+        <div class="card-img-wrap">
+          <img src="https://superapp.id/blog/wp-content/uploads/2022/04/jajansolo_69295374_2443349222573675_3245694075287370282_n-570x468.jpg" alt="Es Doger" />
+          <span class="card-badge badge-berat">Minuman</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Es Doger</div>
+          <div class="card-vendor">Es Doger Babang Bayu</div>
+          <a class="card-location"
+             href="https://maps.app.goo.gl/fumrx6rAMSz9SC2u9?g_st=aw"
+             target="_blank" rel="noopener">
+            <span class="pin">📍</span> Mekarmukti, Cikarang Utara
+          </a>
+          <div class="card-meta"><span class="star">⭐</span> 4.8 · 150 Terjual</div>
+          <div class="card-price">Rp 5.000</div>
+        </div>
+      </div>
+
+      <!-- 9. Royal Smoothies -->
+      <div class="product-card" data-cat="minuman">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1589733955941-5eeaf752f6dd?w=400&q=80" alt="Royal Smoothies" />
+          <span class="card-badge badge-minuman">Minuman</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Royal Smoothies</div>
+          <div class="card-vendor">Royal Smoothies</div>
+          <a class="card-location"
+             href="https://maps.app.goo.gl/xi8iwbDUJFzHMC6n8"
+             target="_blank" rel="noopener">
+            <span class="pin">📍</span> Serang, Cikarang Selatan
+          </a>
+          <div class="card-meta"><span class="star">⭐</span> 4.8 · 95 Terjual</div>
+          <div class="card-price">Rp 15.000</div>
+        </div>
+      </div>
+
+      <!-- 10. Surabi -->
+      <div class="product-card" data-cat="makanan-ringan">
+        <div class="card-img-wrap">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaZoNOoQQIKwNjbDzVCm5fbEdiOV4tAtJDQA&s" alt="Surabi" />
+          <span class="card-badge badge-ringan">Makanan Ringan</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Surabi</div>
+          <div class="card-vendor">Kedai kang ade</div>
+          <a class="card-location"
+             href="https://maps.app.goo.gl/rG7P8nJRzpRQVdKw8"
+             target="_blank" rel="noopener">
+            <span class="pin">📍</span> Ciantra, Cikarang Selatan
+          </a>
+          <div class="card-meta"><span class="star">⭐</span> 4.8 · 180 Terjual</div>
+          <div class="card-price">Rp 5.000</div>
+        </div>
+      </div>
+
+      <!-- 11. Fuji Matcha -->
+      <div class="product-card" data-cat="minuman">
+        <div class="card-img-wrap">
+          <img src="https://down-id.img.susercontent.com/file/id-11134207-7ra0m-mckcoi91u6mv36" alt="Fuji Matcha" />
+          <span class="card-badge badge-minuman">Minuman</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Fuji Matcha</div>
+          <div class="card-vendor">Fuji matcha cikarang</div>
+          <a class="card-location"
+             href="https://maps.app.goo.gl/h4MWbyWuW4pbUQ5d9"
+             target="_blank" rel="noopener">
+            <span class="pin">📍</span> Sukamahi, Cikarang Pusat
+          </a>
+          <div class="card-meta"><span class="star">⭐</span> 4.8 · 120 Terjual</div>
+          <div class="card-price">Rp 12.000</div>
+        </div>
+      </div>
+
+      <!-- 12. Donatsu -->
+      <div class="product-card" data-cat="dessert">
+        <div class="card-img-wrap">
+          <img src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/e795e40f-8c42-4b32-954a-ba56dde6fc71_Go-Biz_20240608_114524.jpeg" alt="Donatsu" />
+          <span class="card-badge badge-dessert">Dessert</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Donatsu</div>
+          <div class="card-vendor">Donatsu Jababeka Cikarang</div>
+          <a class="card-location"
+             href="https://maps.app.goo.gl/Ae14iY5XK56S16tHA"
+             target="_blank" rel="noopener">
+            <span class="pin">📍</span> Mekarmukti, Cikarang Utara
+          </a>
+          <div class="card-meta"><span class="star">⭐</span> 4.8 · 300 Terjual</div>
+          <div class="card-price">Rp 8.000</div>
+        </div>
+      </div>
+
+      <!-- 13. Sate Taichan -->
+      <div class="product-card" data-cat="makanan-pedas">
+        <div class="card-img-wrap">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Sate_taichan_jakarta.jpg" alt="Sate Taichan" />
+          <span class="card-badge badge-pedas">Makanan Pedas</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Sate Taichan Senayan</div>
+          <div class="card-vendor">Sate Taichan Bang Ocit</div>
+          <a class="card-location"
+             href="https://maps.app.goo.gl/kLvHburG86om6PCe6?g_st=aw"
+             target="_blank" rel="noopener">
+            <span class="pin">📍</span> Cikarang Utara
+          </a>
+          <div class="card-meta"><span class="star">⭐</span> 4.7 · 220 Terjual</div>
+          <div class="card-price">Rp 25.000</div>
+        </div>
+      </div>
+
+      <!-- 14. Es Krim -->
+      <div class="product-card" data-cat="minuman">
+        <div class="card-img-wrap">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.ZzV83aks5VoTzhzqs3lswwAAAA?pid=Api&h=220&P=0" alt="Es krim" />
+          <span class="card-badge badge-minuman">Minuman</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Queen Es krim</div>
+          <div class="card-vendor">Queen Es krim</div>
+          <a class="card-location"
+             href="https://maps.app.goo.gl/yeoctNJARvLpQY2b7?g_st=aw"
+             target="_blank" rel="noopener">
+            <span class="pin">📍</span> Tegal danas, Cikarang Timur
+          </a>
+          <div class="card-meta"><span class="star">⭐</span> 4.6 · 150 Terjual</div>
+          <div class="card-price">Rp 10.000</div>
+        </div>
+      </div>
+
+      <!-- 15. Es sakaw -->
+      <div class="product-card" data-cat="minuman">
+        <div class="card-img-wrap">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLWw7pqD7TiMBk5hinA7Vmrw-ofukFgux9GQ&s" alt="Kedai pelangi" />
+          <span class="card-badge badge-minuman">Minuman</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Es sakaw</div>
+          <div class="card-vendor">Es sakaw, es mujito, es boba</div>
+          <a class="card-location"
+             href="https://share.google/jGVvdzw85FstlLZqC"
+             target="_blank" rel="noopener">
+            <span class="pin">📍</span> Jati wangi, Cikarang Barat
+          </a>
+          <div class="card-meta"><span class="star">⭐</span> 4.6 · Terjual</div>
+          <div class="card-price">Rp 15.000</div>
+        </div>
+      </div>
+
+      <!-- 16. Sate Maranggi -->
+      <div class="product-card" data-cat="makanan-berat">
+        <div class="card-img-wrap">
+          <img src="https://images.aws.nestle.recipes/original/c3154a6bd035b2cea65301c7bd7eac83_recipe_website_images_14_juli_1500x700_sate-maranggi.jpg" />
+          <span class="card-badge badge-berat">Makanan Berat</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">sate maranggi</div>
+          <div class="card-vendor">sate maranggi otw suskses</div>
+          <a class="card-location"
+             href="https://maps.app.goo.gl/rJyNzzeMJdoU8Vg86"
+             target="_blank" rel="noopener">
+            <span class="pin">📍</span> Danau Indah, Cikarang Barat
+          </a>
+          <div class="card-meta"><span class="star">⭐</span> 4.6 · Terjual</div>
+          <div class="card-price">Rp 30.000</div>
+        </div>
+      </div>
+
+      <!-- 17. Mille Crepes -->
+      <div class="product-card" data-cat="dessert">
+        <div class="card-img-wrap">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvuP2b2FU9MpcolDUoTeKAiWoN44eYmvnRGQ&s" alt="Mille Crepes" />
+          <span class="card-badge badge-dessert">Dessert</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Mille Crepes</div>
+          <div class="card-vendor">Mille Crepes</div>
+          <a class="card-location"
+             href="https://maps.app.goo.gl/BmA9bL6ayAHg3eRv6?g_st=aw"
+             target="_blank" rel="noopener">
+            <span class="pin">📍</span> Jatireja, Cikarang Timur
+          </a>
+          <div class="card-meta"><span class="star">⭐</span> 4.6 · Terjual</div>
+          <div class="card-price">Rp 15.000</div>
+        </div>
+      </div>
+
+      <!-- 18. Bakso Mie Ayam -->
+      <div class="product-card" data-cat="makanan-berat">
+        <div class="card-img-wrap">
+          <img src="https://garasijogja.com/wp-content/uploads/2018/12/kulineryogya.jpg" />
+          <span class="card-badge badge-berat">Makanan Berat</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Bakso & Mie Ayam mbak</div>
+          <div class="card-vendor">Bakso & Mie Ayam mas  dawer</div>
+          <a class="card-location"
+             href="https://maps.app.goo.gl/kKxGKTsHUtgE3rt29?g_st=aw"
+             target="_blank" rel="noopener">
+            <span class="pin">📍</span> Jatireja, Cikarang Timur
+          </a>
+          <div class="card-meta"><span class="star">⭐</span> 4.6 · Terjual</div>
+          <div class="card-price">Rp 25.000</div>
+        </div>
+      </div>
+
+      <!-- 19. Korean Milky Snow -->
+      <div class="product-card" data-cat="dessert">
+        <div class="card-img-wrap">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYFDLe7K1Uyc1zJ3eL6XFjjsR03UPLC8pa1A&s" alt="Korean Milky Snow" />
+          <span class="card-badge badge-dessert">Dessert</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Korean Milky Snow Ice &...</div>
+          <div class="card-vendor">Misnow (Korean Milky Snow Ice & Tea) Sunter Niaga Mas Jababeka</div>
+          <a class="card-location"
+             href="https://www.google.com/maps/search/Misnow+Korean+Milky+Snow+Ice+Jayamukti+Cikarang+Pusat"
+             target="_blank" rel="noopener">
+            <span class="pin">📍</span> Jaya Mukti, Cikarang Pusat
+          </a>
+          <div class="card-meta"><span class="star">⭐</span> 4.6 · Terjual</div>
+          <div class="card-price">Rp 25.000</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="see-all-wrap">
+      <button class="btn-outline-pink">Lihat Semua Produk</button>
+    </div>
+  </section>
+
+  <!-- ============================
+       ABOUT SECTION
+       ============================ -->
+  <section class="about-section" id="about">
+    <div class="about-img-wrap">
+      <img src="https://image2url.com/r2/default/images/1772256798663-fbab917c-b877-4a77-a171-5ec50ab7cdd0.jpeg" alt="Logo Savoria" />
+      <div class="about-img-blob"></div>
+    </div>
+    <div class="about-content">
+      <div class="about-label">Tentang Kami</div>
+      <h2>
+        <span class="hl">Savoria premium</span> semua rasa favoritmu ada disavoria tempatnya!!
+      </h2>
+      <p>Website ini menjadi platform informasi UMKM lokal yang memudahkan masyarakat menemukan lokasi penjualan usaha kecil di lingkungan sekitar serta membantu UMKM lebih dikenal dan berkembang.</p>
+      <p>Mendorong masyarakat untuk mendukung produk lokal. Dengan mempermudah akses informasi UMKM terdekat.</p>
+      <div class="about-stats">
+        <div class="stat-item">
+          <span class="stat-icon">👥</span>
+          <div>
+            <div class="stat-title">30+ Mitra</div>
+            <div class="stat-sub">UMKM Tergabung</div>
+          </div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-icon">❤️</span>
+          <div>
+            <div class="stat-title">100% Lokal</div>
+            <div class="stat-sub">Bahan pokok Asli</div>
+          </div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-icon">🏆</span>
+          <div>
+            <div class="stat-title">Tercurasi</div>
+            <div class="stat-sub">Kualitas Dijamin</div>
+          </div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-icon">🛍️</span>
+          <div>
+            <div class="stat-title">Mudah</div>
+            <div class="stat-sub">Akses Informasi</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       FOOTER
+       ============================ -->
+  <footer>
+    <div class="footer-grid">
+
+      <div>
+        <div class="footer-brand-logo">SavoriaPremium</div>
+        <p class="footer-brand-desc">Platform promosi produk makanan dan minuman UMKM di daerah Cikarang. Mari dukung produk lokal!</p>
+        <div class="social-row">
+          <a class="social-btn" href="#" title="Instagram">📷</a>
+          <a class="social-btn" href="#" title="Facebook">f</a>
+          <a class="social-btn" href="#" title="Twitter">🐦</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Tautan Cepat</h4>
+        <ul>
+          <li><a href="#">Beranda</a></li>
+          <li><a href="#">Produk Unggulan</a></li>
+          <li><a href="#">Tentang Kami</a></li>
+          <li><a href="#">Hubungi Kami</a></li>
+          <li><a href="#">Daftar Jadi Mitra</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kategori</h4>
+        <ul>
+          <li><a href="#">Makanan Berat</a></li>
+          <li><a href="#">Minuman</a></li>
+          <li><a href="#">Dessert</a></li>
+          <li><a href="#">Makanan Ringan</a></li>
+          <li><a href="#">Makanan pedas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Hubungi Kami</h4>
+        <div class="contact-item">
+          <span class="contact-icon">📍</span>
+          <a class="contact-text contact-maps"
+             href="https://www.google.com/maps/search/Jl+Ciantra+RT009+RW005+Sukadanau+Cikarang+Selatan+Bekasi+Jawa+Barat"
+             target="_blank" rel="noopener">
+            Jl.Ciantra,RT009/RW005,Desa.sukadanau Kecamatan.Cikarang Selatan,Kab.Bekasi,Jawa Barat,Indonesia.
+          </a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">📞</span>
+          <span class="contact-text">+62 858-9236-2876</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">✉️</span>
+          <span class="contact-text">savoriapremium@gmail.com</span>
+        </div>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      2026 savoria premium. All rights reserved. Made with love for Indonesian Food.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
